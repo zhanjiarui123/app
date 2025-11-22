@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:orientation="horizontal"
+    android:background="#ffffff"
+    android:paddingHorizontal="16dp"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="1dp">
+
+    <!-- 指数名称（居左，固定宽度） -->
+    <TextView
+        android:id="@+id/tv_index_name"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:text="穿衣"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:gravity="left"/>
+
+    <!-- 指数建议（居左，占满剩余空间） -->
+    <TextView
+        android:id="@+id/tv_index_value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="建议穿薄外套+T恤，舒适透气"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:gravity="left"/>
+
+</LinearLayout>
